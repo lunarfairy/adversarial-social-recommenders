@@ -1,6 +1,6 @@
-# Adversarial Social Recommenders and Log Auditing
+# Social Recommenders Cheaply Dismantle Cooperation and Evade Outcome Detection
 
-Code and derived outputs for analyzing adversarial tie-recommendation planners, engagement-driven densification, and statistical log audits in networked cooperation games.
+Code and derived outputs accompanying *Social recommenders cheaply dismantle cooperation and evade outcome detection* for analyzing adversarial tie-recommendation planners, engagement-driven densification, and statistical log audits in networked cooperation games.
 
 ## Structure
 
@@ -46,11 +46,13 @@ Set `QUICK=1` for a reduced smoke run or `SERIAL=1` to disable multiprocessing. 
 
 | Figure | Script | Primary Inputs | Outputs |
 |---|---|---|---|
-| Fig. 1 | `code/figures_rev.py` (`fig1`) | `results/numbers.json`, `results/out/acceptance_by_condition.csv` | `Fig1_human_filter.{pdf,png,tif}` |
-| Fig. 2 | `code/figures_rev.py` (`fig2`) | `results/numbers.json` | `Fig2_attack_budgets.{pdf,png,tif}` |
-| Fig. 3 | `code/figures_rev.py` (`fig3`) | `results/numbers.json`, `results/out/audit_power.csv`, `results/out/null_kernels.csv` | `Fig3_audits.{pdf,png,tif}` |
-| Fig. 4 | `code/figures_rev.py` (`fig4`) | `results/human_audit_groups.csv`, `results/out/human_audits.csv`, `results/out/human_compliance.csv` | `Fig4_human_audit.{pdf,png,tif}` |
+| Fig. 2 (data fig. 1) | `code/figures_rev.py` (`fig1`) | `results/numbers.json`, `results/out/acceptance_by_condition.csv` | `Fig1_human_filter.{pdf,png,tif}` |
+| Fig. 3 (data fig. 2) | `code/figures_rev.py` (`fig2`) | `results/numbers.json` | `Fig2_attack_budgets.{pdf,png,tif}` |
+| Fig. 4 (data fig. 3) | `code/figures_rev.py` (`fig3`) | `results/numbers.json`, `results/out/audit_power.csv`, `results/out/null_kernels.csv` | `Fig3_audits.{pdf,png,tif}` |
+| Fig. 5 (data fig. 4) | `code/figures_rev.py` (`fig4`) | `results/human_audit_groups.csv`, `results/out/human_audits.csv`, `results/out/human_compliance.csv` | `Fig4_human_audit.{pdf,png,tif}` |
 | Figs. S1–S5 | `code/figures_si.py` (`figS1`–`figS5`) | `results/numbers.json`, `results/human_traj.json`, `results/out/delta_sensitivity.csv` | `FigS1`–`FigS5.{pdf,png}` |
+
+*(Fig. 1 in the manuscript is a conceptual overview schematic summarizing these empirical and simulation outputs; physical figure filenames `Fig1`–`Fig4` are retained for script compatibility.)*
 
 ## License
 
