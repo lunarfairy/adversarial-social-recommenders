@@ -1,0 +1,18 @@
+{
+ "independent (n2 = 10)": {
+  "fixed_path": 0.05,
+  "sequential_mc": 0.0497
+ },
+ "n2 = 0 if |k1 - 5| >= 3, else 20": {
+  "fixed_path": 0.06790226882901686,
+  "sequential_mc": 0.051
+ },
+ "n2 = 1 if |k1 - 5| >= 2, else 30": {
+  "fixed_path": 0.06058190112235026,
+  "sequential_mc": 0.05035
+ },
+ "n2 = 30 if |k1 - 5| >= 2, else 1": {
+  "fixed_path": 0.03941809887764974,
+  "sequential_mc": 0.05035
+ }
+}
