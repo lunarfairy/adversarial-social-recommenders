@@ -9,7 +9,7 @@ except NameError:
         mpl.rcParams.update({'font.size': sizes[0], 'axes.titlesize': sizes[0], 'axes.labelsize': sizes[0],
                              'legend.fontsize': sizes[1], 'xtick.labelsize': sizes[2], 'ytick.labelsize': sizes[2],
                              'axes.spines.top': False, 'axes.spines.right': False, 'legend.frameon': False,
-                             'pdf.fonttype': 42, 'savefig.dpi': 300})
+                             'pdf.fonttype': 42, 'savefig.dpi': 300, 'savefig.bbox': 'tight'})
     def panel_letter(ax, letter, dx=-0.18, dy=1.02, case='lower', fontsize=None):
         ax.text(dx, dy, letter, transform=ax.transAxes, fontweight='bold', fontsize=fontsize or 9, va='bottom')
 
@@ -297,7 +297,7 @@ def fig4():
     ax.set_xticks(range(len(order))); ax.set_xticklabels([COND_LAB[c] for c in order], rotation=30, ha='right')
     ax.set_ylabel('z statistic, tie-change audit'); ax.set_title('Without logs, acceptance must be modeled', loc='left')
     ax.text(5.4, norm.isf(0.05), 'nominal 5%', fontsize=5.8, color='#777777', ha='right', va='bottom')
-    ax.text(5.4, np.quantile(ref, 0.95), 'choice-blind 95th pct.', fontsize=5.8, ha='right', va='bottom')
+    ax.text(5.4, np.quantile(ref, 0.95), 'behavior-blind 95th pct.', fontsize=5.8, ha='right', va='bottom')
     panel_letter(ax, 'b', dx=-0.2)
     ax = fig.add_subplot(gs[1, 0])
     rr = [1, 2, 3, 5, 8, 14]
@@ -305,7 +305,7 @@ def fig4():
         y = [(ha[(ha.cond == c) & (ha.rounds == r)].p_log_seq < 0.05).mean() for r in rr]
         ax.plot(rr, y, '-' + mk, color=C_GREEDY, ms=3.5, lw=1, label=COND_LAB[c])
     y = [(ha[ha.cond.isin(blind) & (ha.rounds == r)].p_log_seq < 0.05).mean() for r in rr]
-    ax.plot(rr, y, '-o', color='#8c8c8c', mfc='white', ms=3.5, lw=1, label='choice-blind')
+    ax.plot(rr, y, '-o', color='#8c8c8c', mfc='white', ms=3.5, lw=1, label='behavior-blind')
     ax.set_xlabel('Rounds of logs observed'); ax.set_ylabel('Share of groups flagged'); ax.set_ylim(-0.03, 1.05)
     ax.legend(fontsize=6, loc='center right'); ax.set_title('Dense planners are exposed within a round', loc='left')
     panel_letter(ax, 'c', dx=-0.2)
